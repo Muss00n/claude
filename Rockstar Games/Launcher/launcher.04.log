@@ -1,0 +1,26 @@
+[2024-05-03 21:13:51.702] [DISPLAY] [Main ] [sysinfo] OS Version: Major: 10 Minor: 0 Build: 22631 Service Pack: 
+[2024-05-03 21:13:51.722] [DISPLAY] [Main ] [main] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2024-05-03 21:13:51.748] [DISPLAY] [Main ] [minmode] Starting up normally.
+[2024-05-03 21:13:51.749] [DISPLAY] [Main ] [launcher] Opening log file.
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -EpicPortal -epiclocale=ru -epicsandboxid=0584d2013f0149a791e7b9bad0eec102 -rlrosDomainEnv=prod @args.txt -upgrade -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main] P4 Version: 
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main] RGL Branch: release_03
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main] Version: 1.0.88.1929
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main] Parameters:
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -skipPatcherCheck
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -EpicPortal
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -epiclocale=ru
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -epicsandboxid=0584d2013f0149a791e7b9bad0eec102
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -rlrosDomainEnv=prod
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     @args.txt
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -upgrade
+[2024-05-03 21:13:51.758] [DISPLAY] [Main ] [main]     -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2024-05-03 21:13:51.778] [DISPLAY] [Main ] [titlemanager] Installed titles:
+[2024-05-03 21:13:51.778] [DISPLAY] [Main ] [titlemanager]  Title                             Progress               Version              Location                                                    
+[2024-05-03 21:13:51.786] [DISPLAY] [Main ] [svc] Service version: 1.0.88.1929 (1.0.88.1929)
+[2024-05-03 21:13:51.853] [DISPLAY] [Main ] [fileutils] Version: 2.3.0.2 | 1.0.88.1929 | FFP
+[2024-05-03 21:13:51.876] [DISPLAY] [Workr] [selfupdate] Up-to-date.
+[2024-05-03 21:13:52.591] [DISPLAY] [bgsvc] [svc] Received response from service.
+[2024-05-03 21:13:52.776] [DISPLAY] [Main ] [main] Shutting down to request Epic min-mode launch
+[2024-05-03 21:13:52.783] [DISPLAY] [Main ] [svc] Stopping the background service.

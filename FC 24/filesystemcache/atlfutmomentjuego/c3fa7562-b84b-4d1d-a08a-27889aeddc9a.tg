@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestingGameData version="4">
+  <SkillGameSetup mActorsEnabledForPMA="0x0"/>
+  <Players>
+    <Player PlayerId="0">
+      <Launcher mPosX="170" mPosX_HEX="0x432A0000" mPosZ="-0" mPosZ_HEX="0x80000000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="-3.1415928" mFaceAngle_HEX="0xC0490FDB" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="1" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="1">
+      <Launcher mPosX="5" mPosX_HEX="0x40A00000" mPosZ="5" mPosZ_HEX="0x40A00000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="2">
+      <Launcher mPosX="10" mPosX_HEX="0x41200000" mPosZ="10" mPosZ_HEX="0x41200000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="3">
+      <Launcher mPosX="15" mPosX_HEX="0x41700000" mPosZ="15" mPosZ_HEX="0x41700000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="4">
+      <Launcher mPosX="20" mPosX_HEX="0x41A00000" mPosZ="20" mPosZ_HEX="0x41A00000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="5">
+      <Launcher mPosX="25" mPosX_HEX="0x41C80000" mPosZ="25" mPosZ_HEX="0x41C80000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="6">
+      <Launcher mPosX="30" mPosX_HEX="0x41F00000" mPosZ="30" mPosZ_HEX="0x41F00000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="7">
+      <Launcher mPosX="35" mPosX_HEX="0x420C0000" mPosZ="35" mPosZ_HEX="0x420C0000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="8">
+      <Launcher mPosX="40" mPosX_HEX="0x42200000" mPosZ="40" mPosZ_HEX="0x42200000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="-0" mFaceAngle_HEX="0x80000000" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="9">
+      <Launcher mPosX="45" mPosX_HEX="0x42340000" mPosZ="45" mPosZ_HEX="0x42340000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="10">
+      <Launcher mPosX="50" mPosX_HEX="0x42480000" mPosZ="50" mPosZ_HEX="0x42480000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="11">
+      <Launcher mPosX="-40" mPosX_HEX="0xC2200000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="12">
+      <Launcher mPosX="-35" mPosX_HEX="0xC20C0000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="13">
+      <Launcher mPosX="-30" mPosX_HEX="0xC1F00000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="14">
+      <Launcher mPosX="-25" mPosX_HEX="0xC1C80000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="15">
+      <Launcher mPosX="-20" mPosX_HEX="0xC1A00000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="16">
+      <Launcher mPosX="-15" mPosX_HEX="0xC1700000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="17">
+      <Launcher mPosX="-10" mPosX_HEX="0xC1200000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="18">
+      <Launcher mPosX="-170" mPosX_HEX="0xC32A0000" mPosZ="-0" mPosZ_HEX="0x80000000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="19">
+      <Launcher mPosX="60" mPosX_HEX="0x42700000" mPosZ="60" mPosZ_HEX="0x42700000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="20">
+      <Launcher mPosX="65" mPosX_HEX="0x42820000" mPosZ="65" mPosZ_HEX="0x42820000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="21">
+      <Launcher mPosX="70" mPosX_HEX="0x428C0000" mPosZ="70" mPosZ_HEX="0x428C0000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="22">
+      <Launcher mPosX="75" mPosX_HEX="0x42960000" mPosZ="75" mPosZ_HEX="0x42960000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="23">
+      <Launcher mPosX="80" mPosX_HEX="0x42A00000" mPosZ="80" mPosZ_HEX="0x42A00000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="24">
+      <Launcher mPosX="85" mPosX_HEX="0x42AA0000" mPosZ="85" mPosZ_HEX="0x42AA0000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="25">
+      <Launcher mPosX="90" mPosX_HEX="0x42B40000" mPosZ="90" mPosZ_HEX="0x42B40000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="26">
+      <Launcher mPosX="95" mPosX_HEX="0x42BE0000" mPosZ="95" mPosZ_HEX="0x42BE0000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="27">
+      <Launcher mPosX="100" mPosX_HEX="0x42C80000" mPosZ="100" mPosZ_HEX="0x42C80000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="28">
+      <Launcher mPosX="105" mPosX_HEX="0x42D20000" mPosZ="105" mPosZ_HEX="0x42D20000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="29">
+      <Launcher mPosX="-5" mPosX_HEX="0xC0A00000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="30">
+      <Launcher mPosX="-0" mPosX_HEX="0x80000000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="31">
+      <Launcher mPosX="5" mPosX_HEX="0x40A00000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="32">
+      <Launcher mPosX="10" mPosX_HEX="0x41200000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="33">
+      <Launcher mPosX="15" mPosX_HEX="0x41700000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="34">
+      <Launcher mPosX="20" mPosX_HEX="0x41A00000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="35">
+      <Launcher mPosX="25" mPosX_HEX="0x41C80000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="36">
+      <Launcher mPosX="20" mPosX_HEX="0x41A00000" mPosZ="-20" mPosZ_HEX="0xC1A00000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="37">
+      <Launcher mPosX="-135" mPosX_HEX="0xC3070000" mPosZ="-115" mPosZ_HEX="0xC2E60000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="38">
+      <Launcher mPosX="135" mPosX_HEX="0x43070000" mPosZ="115" mPosZ_HEX="0x42E60000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="39">
+      <Launcher mPosX="45" mPosX_HEX="0x42340000" mPosZ="-229.656" mPosZ_HEX="0xC365A7F0" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="40">
+      <Launcher mPosX="20" mPosX_HEX="0x41A00000" mPosZ="-200" mPosZ_HEX="0xC3480000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+    <Player PlayerId="41">
+      <Launcher mPosX="-20" mPosX_HEX="0xC1A00000" mPosZ="-200" mPosZ_HEX="0xC3480000" mMoveAngle="0" mMoveAngle_HEX="0x0" mFaceAngle="0" mFaceAngle_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mLongTermFatigue="0" mLongTermFatigue_HEX="0x0" mShortTermFatigue="0" mShortTermFatigue_HEX="0x0" mDisabled="0" mUseFatigue="0" mStartOnGroundPose="0" mLaunchDelay="0" mHoldingBall="0" mVisible="1"/>
+    </Player>
+  </Players>
+  <PlayerSteps/>
+  <mBallLaunchers mNumBallLaunchers="32">
+    <mBallOverrides mRadius="0" mRadius_HEX="0x0" mInAirRadius="0" mInAirRadius_HEX="0x0"/>
+    <mBallLauncher mId="0" mActive="0" mPosX="-0" mPosX_HEX="0x80000000" mPosY="-0" mPosY_HEX="0x80000000" mPosZ="-0" mPosZ_HEX="0x80000000" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="0" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="1" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="1" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="2" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="2" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="3" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="3" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="4" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="4" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="5" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="5" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="6" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="6" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="7" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="7" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="8" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="8" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="9" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="9" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="10" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="10" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="11" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="11" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="12" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="12" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="13" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="13" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="14" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="14" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="15" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="15" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="16" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="16" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="17" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="17" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="18" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="18" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="19" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="19" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="20" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="20" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="21" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="21" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="22" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="22" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="23" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="23" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="24" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="24" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="25" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="25" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="26" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="26" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="27" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="27" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="28" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="28" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="29" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="29" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="30" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="30" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBallLauncher mId="31" mActive="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0" mDelay="0" mChipShot="0" mTouchType="LAUNCHER" mTouchPlayer="-1" mAnimType="NORMAL" mPassType="GROUND"/>
+    <mBallLauncherRandomRange mId="31" mEnabled="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mSpeed="0" mSpeed_HEX="0x0" mXZAngle="0" mXZAngle_HEX="0x0" mElevAngle="0" mElevAngle_HEX="0x0" mPitch="0" mPitch_HEX="0x0" mRoll="0" mRoll_HEX="0x0"/>
+    <mBall mBallId="0" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="6" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+    <mBall mBallId="-1" mPosX="0" mPosX_HEX="0x0" mPosY="0" mPosY_HEX="0x0" mPosZ="0" mPosZ_HEX="0x0" mActive="0" mDefaultBall="0" mDelay="0"/>
+  </mBallLaunchers>
+  <mCommonSetup mSwapFieldLengthSide="0" mDisableGoalNets="0" mDisableCornerFlags="0" mEnableEnvCollisionOnPitch="0" mDisablePropExtras="1" mDisablePhysics="0" mDisableCpuSubstitutions="1" mStartDelayTime="0" mEndDelayTime="0" mAllowUserOverride="0" mKickErrorOptions="" mEnableEmptyNetLogic="0" mKnownBroken="0" mPriority="0" mDefaultToInGameAI="1" mPassReceiverId="0,1" mLastTouchPlayerId="0,-1" mEnableUCC="0" mEnableProfile="0" mEvaluationScore="-1" mHudElements="" mCurrentMode="0" mCurrentCategory="0" mIsMultipleActiveBalls="0" mStartingPropSceneIndex="0" mAttributes="Scenario,">
+    <Random AlwaysRandom="0"/>
+    <SetplaySetup mSetplayPositionsOverride="0" mSetplayOverride="None" mSetplayStartOnChoreo="0" mChoreoSetplays="" mResetOnOutOfPlay="0" mNextKickoffTeamSide="-1">
+      <SetplayRule mCheckerType="CheckerDebugTrigger" mSetplays="SetplayTest,"/>
+      <SetplayRule mCheckerType="CheckerDropBall" mSetplays="SetplayDropBall,"/>
+      <SetplayRule mCheckerType="CheckerForfeit" mSetplays="SetplayForfeit,"/>
+      <SetplayRule mCheckerType="CheckerFoul" mSetplays="SetplayForfeit,SetplayPenalty,SetplayFreeKick,"/>
+      <SetplayRule mCheckerType="CheckerGoallineDefense" mSetplays="SetplayShootout,SetplayCorner,"/>
+      <SetplayRule mCheckerType="CheckerGoallineOffence" mSetplays="SetplayShootout,SetplayGoalKick,"/>
+      <SetplayRule mCheckerType="CheckerInvalidGoalScored" mSetplays="SetplayShootout,SetplayCorner,SetplayGoalKick,"/>
+      <SetplayRule mCheckerType="CheckerGoalScored" mSetplays="SetplayShootout,SetplayKickoff,"/>
+      <SetplayRule mCheckerType="CheckerHalfEnd" mSetplays="SetplayEndHalf,"/>
+      <SetplayRule mCheckerType="CheckerOffside" mSetplays="SetplayFreeKick,"/>
+      <SetplayRule mCheckerType="CheckerShootoutMiss" mSetplays="SetplayShootout,"/>
+      <SetplayRule mCheckerType="CheckerSideline" mSetplays="SetplayShootout,SetplayThrowin,"/>
+      <StartHalfRule SetplayHandler="SetplayKickoff"/>
+      <StartHalfRule SetplayHandler="SetplayKickoff"/>
+      <StartHalfRule SetplayHandler="SetplayKickoff"/>
+      <StartHalfRule SetplayHandler="SetplayKickoff"/>
+      <StartHalfRule SetplayHandler="SetplayShootout"/>
+      <DisabledGoals teamSide="0" types=""/>
+      <DisabledGoals teamSide="1" types=""/>
+    </SetplaySetup>
+    <ClockSetup mHalfType="0" mSeconds="0" mInjurySeconds="0" mNoInjuryTime="0" mNoTimeLimit="0" mOOPClockUpdateState="CLOCK_UPDATE_REAL_TIME"/>
+    <AiTeamSetup mEnableFullPositioning="1" mEnableTacticState="1"/>
+    <PitchSetup/>
+    <RulesSetup/>
+  </mCommonSetup>
+  <DbSetup allowOverrides="0" isSmallSided="0" isFutsal="0">
+    <FoulOptions minPlayerToPlay="7" numOfShootoutRounds="5" survivalModeMaxEjectedPlayer="4" survivalModeMaxRedCardToContinue="2" handballs="0" maxInjuryType="RED" bookings="0" offsides="1" injuries="0" advantages="1" fouls="1" accumulatedFouls="0" allowGKRedCard="0" superAggressiveCpuAi="0"/>
+    <PlayerData ignore="1" id="0"/>
+    <PlayerData ignore="1" id="1"/>
+    <PlayerData ignore="1" id="2"/>
+    <PlayerData ignore="1" id="3"/>
+    <PlayerData ignore="1" id="4"/>
+    <PlayerData ignore="1" id="5"/>
+    <PlayerData ignore="1" id="6"/>
+    <PlayerData ignore="1" id="7"/>
+    <PlayerData ignore="1" id="8"/>
+    <PlayerData ignore="1" id="9"/>
+    <PlayerData ignore="1" id="10"/>
+    <PlayerData ignore="1" id="11"/>
+    <PlayerData ignore="1" id="12"/>
+    <PlayerData ignore="1" id="13"/>
+    <PlayerData ignore="1" id="14"/>
+    <PlayerData ignore="1" id="15"/>
+    <PlayerData ignore="1" id="16"/>
+    <PlayerData ignore="1" id="17"/>
+    <PlayerData ignore="1" id="18"/>
+    <PlayerData ignore="1" id="19"/>
+    <PlayerData ignore="1" id="20"/>
+    <PlayerData ignore="1" id="21"/>
+    <PlayerData ignore="1" id="22"/>
+    <PlayerData ignore="1" id="23"/>
+    <PlayerData ignore="1" id="24"/>
+    <PlayerData ignore="1" id="25"/>
+    <PlayerData ignore="1" id="26"/>
+    <PlayerData ignore="1" id="27"/>
+    <PlayerData ignore="1" id="28"/>
+    <PlayerData ignore="1" id="29"/>
+    <PlayerData ignore="1" id="30"/>
+    <PlayerData ignore="1" id="31"/>
+    <PlayerData ignore="1" id="32"/>
+    <PlayerData ignore="1" id="33"/>
+    <PlayerData ignore="1" id="34"/>
+    <PlayerData ignore="1" id="35"/>
+    <PlayerData ignore="1" id="36"/>
+    <PlayerData ignore="1" id="37"/>
+    <PlayerData ignore="1" id="38"/>
+    <PlayerData ignore="1" id="39"/>
+    <PlayerData ignore="1" id="40"/>
+    <PlayerData ignore="1" id="41"/>
+    <StartingEvents>
+      <Goals side="0"/>
+      <Goals side="1"/>
+    </StartingEvents>
+  </DbSetup>
+  <PropScene mNumScenes="1">
+    <PropData mNumProps="0"/>
+  </PropScene>
+  <Scoring>
+    <mTimerScore MIN_VAL="0" MIN_VAL_HEX="0x0" MAX_VAL="0" MAX_VAL_HEX="0x0" MIN_VAL_SCORE="0" MIN_VAL_SCORE_HEX="0x0" MAX_VAL_SCORE="0" MAX_VAL_SCORE_HEX="0x0"/>
+    <mNumTriesScore MIN_VAL="0" MIN_VAL_HEX="0x0" MAX_VAL="0" MAX_VAL_HEX="0x0" MIN_VAL_SCORE="0" MIN_VAL_SCORE_HEX="0x0" MAX_VAL_SCORE="0" MAX_VAL_SCORE_HEX="0x0"/>
+    <mMagnitudeModifier MIN_VAL="0" MIN_VAL_HEX="0x0" MAX_VAL="0" MAX_VAL_HEX="0x0" MIN_VAL_SCORE="0" MIN_VAL_SCORE_HEX="0x0" MAX_VAL_SCORE="0" MAX_VAL_SCORE_HEX="0x0"/>
+    <mAccuracyModifier MIN_VAL="0" MIN_VAL_HEX="0x0" MAX_VAL="0" MAX_VAL_HEX="0x0" MIN_VAL_SCORE="0" MIN_VAL_SCORE_HEX="0x0" MAX_VAL_SCORE="0" MAX_VAL_SCORE_HEX="0x0"/>
+    <mPropPropCollisionScoring MIN_VAL="0" MIN_VAL_HEX="0x0" MAX_VAL="0" MAX_VAL_HEX="0x0" MIN_VAL_SCORE="0" MIN_VAL_SCORE_HEX="0x0" MAX_VAL_SCORE="0" MAX_VAL_SCORE_HEX="0x0"/>
+    <mKickTypeModifers/>
+  </Scoring>
+  <Objectives/>
+</TestingGameData>
+<jlt><![CDATA[ 
+(include_file "/jlt_lib/library.jlt") 
+(include_file "/jlt_lib/momentSetUp.jlt") 
+
+;This function gets called once at the beginning of the skillgame.
+;Does not get called on reset. This is a good place to set all your global variables, prefabs, etc.
+(defun (OnStartup) 
+  (printa "+++++START+++++") 
+  (lib_Initialize) 
+  (lib_SetDefaultCameraAndHud) 
+  (set homeTeam 
+    (lib_ReturnListWithSequentialNumbers 0 17 1)) 
+  (set homeTeam 
+    (filter_list 
+      (defun (lambda playerId) 
+        (return 
+          (lxIsPlayingPlayerOnTeam TeamSide.TEAM_HOME playerId))) homeTeam)) 
+  (set awayTeam 
+    (lib_ReturnListWithSequentialNumbers 18 35 1)) 
+  (set awayTeam 
+    (filter_list 
+      (defun (lambda playerId) 
+        (return 
+          (lxIsPlayingPlayerOnTeam TeamSide.TEAM_AWAY playerId))) awayTeam)) 
+  (lib_IsMoment true 5 homeTeam awayTeam 0) 
+  (SetMoments)) 
+
+;Return true from this function to reset the skillgame. 
+;This is a good place to check for conditions that should cause this skillgame to reset.
+(defun (ShouldReset) 
+  (return false)) 
+
+;This functions gets called when reset has been triggered (end of timeline reached, ball goes oop, etc)
+;There will be a delay before actual reset happens
+(defun (OnResetTriggered) 
+  (lib_ForResetTriggered)) 
+
+;This function gets called just before the game resets
+(defun (JustBeforeReset) 
+  (lib_OnBeforeReset)) 
+
+;This function gets called every time the game resets.
+(defun (OnReset) 
+  (printa "==========") 
+  (lib_OnResetInitialize)) 
+
+(defun (PlaceRandomBallLocation) 
+  (local radiusDist 160) 
+  (set startPos 
+    (GetRandomPosInRadius 
+      (Pos 0 0 0) radiusDist 0 0)) 
+  (do_while 
+    (defun (lambda) 
+      (return 
+        (not (lxIsPosInPitch startPos)))) 
+    (defun (lambda) 
+      (set startPos 
+        (GetRandomPosInRadius 
+          (Pos 0 0 0) radiusDist 0 0))))) 
+
+(defun (SetMoments) 
+  (local ranBallModify 
+    (make_list TouchType.DRIBBLE_KNOCK_ON TouchType.CROSS TouchType.PASS TouchType.NONE)) 
+  (local zMod 1.6) 
+  (local distCheck 10) 
+  (local lowestDist -110) 
+  (local midDist -10) 
+  (local highDist 60) 
+  (PlaceRandomBallLocation$!) 
+  (set startPos 
+    (lxGetBallPos BallId.BALL0)) 
+  (if 
+    (<= startPos.x lowestDist) 
+    (printa "In Zone Moment") 
+    (lib_SetUpForMomentWithFormation true startPos 40 110 80 40 10 50 100 zMod) 
+    (local startingPlayerPos 
+      (lxGetPlayerPos m_playerStartingWithBall)) 
+    (local distMoveCloser 60) 
+    (apply_all 
+      (defun (lambda playerStruct) 
+        (local localPlayerPos 
+          (lxGetPlayerPos playerStruct.playerId)) 
+        (local playerToStartAngle 
+          (GetAngleBetweenPositions localPlayerPos startingPlayerPos)) 
+        (if 
+          (and 
+            (> (GetDistance localPlayerPos startingPlayerPos) distCheck) 
+            (< (GetDistance localPlayerPos startingPlayerPos) distMoveCloser) 
+            (~= playerStruct.playerId m_playerStartingWithBall)) 
+          (lxTeleportPlayer playerStruct.playerId 
+            (lxAddPolar2D localPlayerPos 
+              (* distCheck 2) playerToStartAngle) playerToStartAngle m_ballPlacementAngle 
+            (lib_ReturnPlayerSpeed playerStruct.fieldZone)))) 
+      (lib_ReturnAllOfFieldZoneFromTeam m_oppTeam.playerList FieldZone.Defender)) 
+    (set ranBallModify 
+      (make_list TouchType.DRIBBLE_KNOCK_ON TouchType.NONE))) 
+  (if 
+    (and 
+      (>= startPos.x lowestDist) 
+      (<= startPos.x midDist)) 
+    (printa "Far Attack Beat") 
+    (lib_SetUpForMomentWithFormation true startPos 25 120 85 50 40 60 105 zMod) 
+    (apply_all 
+      (defun (lambda playerStruct) 
+        (local localPlayerPos 
+          (lxGetPlayerPos playerStruct.playerId)) 
+        (local maxZCheck 40) 
+        (if 
+          (<= (math.abs localPlayerPos.z) maxZCheck) 
+          (lib_ModifyPlayerXZ playerStruct.playerId 30 40 -10 10 0.5))) 
+      (lib_ReturnAllOfFieldZoneFromTeam m_oppTeam.playerList FieldZone.Defender))) 
+  (if 
+    (and 
+      (>= startPos.x midDist) 
+      (<= startPos.x highDist)) 
+    (printa "Mid Attack Beat") 
+    (lib_SetUpForMomentWithFormation true startPos 35 80 50 30 0 40 70 zMod) 
+    (apply_all 
+      (defun (lambda playerStruct) 
+        (local localPlayerPos 
+          (lxGetPlayerPos playerStruct.playerId)) 
+        (local maxZCheck 40) 
+        (if 
+          (>= (math.abs localPlayerPos.z) maxZCheck) 
+          (lib_ModifyPlayerXZ playerStruct.playerId -50 -30 -10 10 0.5))) 
+      (lib_ReturnAllOfFieldZoneFromTeam m_oppTeam.playerList FieldZone.Defender))) 
+  (if 
+    (> startPos.x highDist) 
+    (printa "Defence Panic") 
+    (lib_SetUpForMomentWithFormation true startPos 30 -50 -70 -110 -100 -80 -15 zMod) 
+    (local startingPlayerPos 
+      (lxGetPlayerPos m_playerStartingWithBall)) 
+    (apply_all 
+      (defun (lambda playerStruct) 
+        (local localPlayerPos 
+          (lxGetPlayerPos playerStruct.playerId)) 
+        (local playerToStartAngle 
+          (GetAngleBetweenPositions localPlayerPos startingPlayerPos)) 
+        (lxTeleportPlayer playerStruct.playerId 
+          (lxAddPolar2D localPlayerPos distCheck playerToStartAngle) playerToStartAngle m_ballPlacementAngle 
+          (lib_ReturnPlayerSpeed playerStruct.fieldZone))) 
+      (lib_ReturnAllOfFieldZoneFromTeam m_oppTeam.playerList FieldZone.Forward))) 
+  (lib_ModifyPlayerPosBasedOnStartingPos m_mainUser 0 5 0 5 0.3) 
+  (lib_StartingSafetyPush distCheck) 
+  (local passToUse 
+    (first 
+      (ShuffleList ranBallModify))) 
+  (if 
+    (~= passToUse TouchType.NONE) 
+    (lib_ModifyBallStart 0.3 passToUse))) 
+
+;This function will get called every frame
+(defun (UpdateGame)) ]]></jlt>

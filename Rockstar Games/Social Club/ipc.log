@@ -1,0 +1,14 @@
+[0331/182914:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0331/182914:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.
+[0331/183200:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0331/183200:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.
+[0407/195022:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0407/195022:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.
+[0503/211452:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0503/211452:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.
+[0505/210856:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0505/210856:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.
+[0506/181544:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0506/181544:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.
+[0507/125129:WARNING:ipc_channel_win.cc(153)] failed to create pipe: 2
+[0507/125129:WARNING:ipc_channel_win.cc(46)] Unable to create pipe named "rgsc_launcher_0" in client mode.

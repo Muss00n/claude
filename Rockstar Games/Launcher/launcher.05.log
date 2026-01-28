@@ -1,0 +1,71 @@
+[2024-05-03 21:13:09.301] [DISPLAY] [Main ] [sysinfo] OS Version: Major: 10 Minor: 0 Build: 22631 Service Pack: 
+[2024-05-03 21:13:09.356] [DISPLAY] [Main ] [main] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2024-05-03 21:13:09.446] [DISPLAY] [Main ] [minmode] Running in Epic mode.
+[2024-05-03 21:13:09.446] [DISPLAY] [Main ] [minmode] Title Id: gta5
+[2024-05-03 21:13:09.446] [DISPLAY] [Main ] [minmode] Location: C:\Program Files\Epic Games\GTAV
+[2024-05-03 21:13:09.446] [DISPLAY] [Main ] [launcher] Opening log file.
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -epicAppId=gta5  -AUTH_LOGIN=unused -AUTH_PASSWORD=6540f5a99e4a46569b17c79eb9373e45 -AUTH_TYPE=exchangecode -epicapp=9d2d0eb64d5c44529cece33fe2a46482 -epicenv=Prod -EpicPortal  -epicusername="derizmog" -epicuserid=1970f30fad164966b9d29657ca96a6b9 -epiclocale=ru -epicsandboxid=0584d2013f0149a791e7b9bad0eec102 -rlrosDomainEnv=prod @args.txt
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main] P4 Version: 
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main] RGL Branch: release_02
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main] Version: 1.0.87.1898
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main] Parameters:
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -ignoreDifferentVideoCard
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -skipPatcherCheck
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epicAppId=gta5
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -AUTH_LOGIN=unused
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -AUTH_PASSWORD=6540f5a99e4a46569b17c79eb9373e45
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -AUTH_TYPE=exchangecode
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epicapp=9d2d0eb64d5c44529cece33fe2a46482
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epicenv=Prod
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -EpicPortal
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epicusername=derizmog
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epicuserid=1970f30fad164966b9d29657ca96a6b9
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epiclocale=ru
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -epicsandboxid=0584d2013f0149a791e7b9bad0eec102
+[2024-05-03 21:13:09.456] [DISPLAY] [Main ] [main]     -rlrosDomainEnv=prod
+[2024-05-03 21:13:09.530] [DISPLAY] [Main ] [titlemanager] Installed titles:
+[2024-05-03 21:13:09.530] [DISPLAY] [Main ] [titlemanager]  Title                             Progress               Version              Location                                                    
+[2024-05-03 21:13:09.575] [DISPLAY] [Main ] [svc] Service version: 1.0.87.1898 (1.0.87.1898)
+[2024-05-03 21:13:10.786] [DISPLAY] [Main ] [fileutils] Version: 2.3.0.2 | 1.0.87.1898 | FFP
+[2024-05-03 21:13:10.850] [DISPLAY] [Workr] [selfupdate] Up-to-date.
+[2024-05-03 21:13:12.019] [DISPLAY] [bgsvc] [svc] Received response from service.
+[2024-05-03 21:13:12.799] [DISPLAY] [Main ] [systemtray] System tray: enabled
+[2024-05-03 21:13:12.822] [DISPLAY] [Main ] [launcher] Passed check: majorVersion(10.0.22631) >= 10
+[2024-05-03 21:13:12.828] [DISPLAY] [Workr] [idownloader] Starting download of 'https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml'
+[2024-05-03 21:13:13.041] [DISPLAY] [Workr] [idownloader] Completed download of 'https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml' (status: 0/200)
+[2024-05-03 21:13:13.041] [DISPLAY] [Workr] [titlemanager] Downloading title list...
+[2024-05-03 21:13:13.041] [DISPLAY] [Workr] [titlemanager] Downloading default title list (SCS)...
+[2024-05-03 21:13:13.041] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken='
+[2024-05-03 21:13:13.984] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=' (status: 0/200)
+[2024-05-03 21:13:13.984] [DISPLAY] [Workr] [titlemanager] Title list updated.
+[2024-05-03 21:13:13.984] [DISPLAY] [Workr] [launcher] Checking for self-update...
+[2024-05-03 21:13:13.998] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetBuildManifestFullNoAuth?branchAccessToken=BRANCHACCESS token="QChEvOEowGnq/P9l57Bgwg1G2EsN2TCI7KBTexK2dCc/Q7S5feqM6u48KjhPuEfU7SuczqBnYbk9bNdN5RVjog==",signature="lJV4aGSC/xqtGmJE+PRNWh2fD0CtvCsQnCeM5eFowsk="'
+[2024-05-03 21:13:15.209] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetBuildManifestFullNoAuth?branchAccessToken=BRANCHACCESS token="QChEvOEowGnq/P9l57Bgwg1G2EsN2TCI7KBTexK2dCc/Q7S5feqM6u48KjhPuEfU7SuczqBnYbk9bNdN5RVjog==",signature="lJV4aGSC/xqtGmJE+PRNWh2fD0CtvCsQnCeM5eFowsk="' (status: 0/200)
+[2024-05-03 21:13:15.214] [DISPLAY] [Workr] [statuschecker] Title Rockstar Games Launcher: 0.0 КБ / 199.98 МБ
+[2024-05-03 21:13:15.214] [DISPLAY] [Workr] [selfupdate] Updating launcher...
+[2024-05-03 21:13:15.614] [DISPLAY] [Admin] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/RetrieveFileChunkNoAuthMulti'
+[2024-05-03 21:13:16.551] [DISPLAY] [Admin] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/RetrieveFileChunkNoAuthMulti' (status: 0/200)
+[2024-05-03 21:13:44.781] [DISPLAY] [Workr] [downloadprogress] Dl: D|209695458|29|10|0|0
+[2024-05-03 21:13:44.791] [DISPLAY] [Workr] [titleupdater] Launcher needs to restart to be made up-to-date.
+[2024-05-03 21:13:44.791] [DISPLAY] [Workr] [titleupdater] Update of Rockstar Games Launcher succeeded; needs restart to complete.
+[2024-05-03 21:13:44.846] [DISPLAY] [Workr] [selfupdate] Applying downloaded self-update...
+[2024-05-03 21:13:45.168] [DISPLAY] [Workr] [title] Installed launcher version in registry updated: 1.0.87.1898 -> 1.0.88.1929
+[2024-05-03 21:13:45.168] [DISPLAY] [Workr] [title] Updated version via [sfv] for title Rockstar Games Launcher : 1.0.88.1929
+[2024-05-03 21:13:46.495] [DISPLAY] [Workr] [title] Current version for title [pv] Rockstar Games Launcher : 1.0.87.1898
+[2024-05-03 21:13:46.545] [DISPLAY] [Workr] [title] Installed launcher version in registry updated: 1.0.88.1929 -> 1.0.87.1898
+[2024-05-03 21:13:46.882] [WARNING] [bgsvc] [svc_transactionqueue] Transaction failed: 96
+[2024-05-03 21:13:46.882] [ ERROR ] [Workr] [svc_chunk] Failed to delete: C:\Program Files\Rockstar Games\Launcher\RockstarService.exe.old
+[2024-05-03 21:13:46.944] [WARNING] [bgsvc] [svc_transactionqueue] Transaction failed: 97
+[2024-05-03 21:13:46.944] [ ERROR ] [Workr] [svc_chunk] Failed to delete: C:\Program Files\Rockstar Games\Launcher\Launcher.exe.old
+[2024-05-03 21:13:48.030] [DISPLAY] [Workr] [title] Installed launcher version in registry updated: 1.0.87.1898 -> 1.0.88.1929
+[2024-05-03 21:13:48.030] [DISPLAY] [Workr] [title] Updated version via [sfv] for title Rockstar Games Launcher : 1.0.88.1929
+[2024-05-03 21:13:48.073] [DISPLAY] [Workr] [selfupdate] Self-update applied, need to restart.
+[2024-05-03 21:13:48.111] [DISPLAY] [Workr] [launcher] Restarting to apply self-update...
+[2024-05-03 21:13:48.111] [DISPLAY] [Workr] [lifecycle] Setting to restart after exit.
+[2024-05-03 21:13:48.111] [DISPLAY] [Workr] [external] Requesting Epic re-launch of title '9d2d0eb64d5c44529cece33fe2a46482'
+[2024-05-03 21:13:48.111] [DISPLAY] [Workr] [launcher] Shutdown requested! Forced: false
+[2024-05-03 21:13:48.111] [DISPLAY] [Workr] [launcher] Completed Social Club Pre-initialization tasks
+[2024-05-03 21:13:48.142] [DISPLAY] [Main ] [launcher] StartShutdown - Now in progress
+[2024-05-03 21:13:48.428] [DISPLAY] [Main ] [app] Application quit requested (exit code: 0)
+[2024-05-03 21:13:48.469] [DISPLAY] [Main ] [svc] Stopping the background service.
