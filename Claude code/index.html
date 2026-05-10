@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoBiomed Kazakhstan – Anosan Antiseptics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* ---- Colour palette ---- */
+    :root {
+      --blue-light: #e6f4ff;   /* light blue background */
+      --blue-main:  #0066cc;   /* primary blue */
+      --white:      #ffffff;
+    }
+
+    /* ---- Global reset ---- */
+    *, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family: system-ui, -apple-system, Arial, sans-serif;
+      background: var(--blue-light);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a { color: var(--blue-main); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ---- Layout ---- */
+    header {
+      background: var(--blue-main);
+      color: var(--white);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin:0; font-size: 2rem; }
+
+    .container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+
+    .hero {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    }
+    .hero img { max-width: 200px; margin-bottom: 1rem; }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .product-card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+      text-align: center;
+    }
+    .product-card img {
+      width: 100%; max-height: 150px; object-fit: contain;
+      margin-bottom: .5rem;
+    }
+    .product-card h3 { margin: .5rem 0; font-size: 1.2rem; }
+    .product-card p { font-size: .9rem; color: #555; }
+
+    footer {
+      background: var(--blue-main);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+    .nav ul li a{display:inline-block;padding:0.5rem 1rem;background:var(--blue-main);color:var(--white);border-radius:4px;text-decoration:none;}
+    .nav ul li a:hover{opacity:0.9;}
+  </style>
+
+    <style>
+      /* Modern minimalistic styles */
+      :root {
+        --primary:#4a90e2;
+        --accent:#ff6f61;
+        --bg:#f7fafc;
+        --text:#2d3748;
+        --white:#ffffff;
+      }
+      body{font-family:system-ui, -apple-system, Arial, sans-serif;background:var(--bg);color:var(--text);margin:0;}
+      header{background:var(--primary);color:var(--white);padding:1rem;text-align:center;position:sticky;top:0;z-index:10;}
+      .nav ul{display:flex;gap:0.5rem;justify:center;margin:0;padding:0;list-style:none;}
+      .nav a{display:inline-block;padding:0.5rem 1rem;background:var(--accent);color:var(--white);border-radius:4px;text-decoration:none;transition:opacity .2s;}
+      .nav a:hover{opacity:0.85;}
+      .container{max-width:960px;margin:2rem auto;padding:0 1rem;}
+      .hero{background:var(--white);padding:2rem;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1);text-align:center;}
+      .product-card{background:var(--white);border-radius:8px;padding:1rem;box-shadow:0 2px 6px rgba(0,0,0,.05);text-align:center;}
+      footer{background:var(--primary);color:var(--white);text-align:center;padding:1rem;margin-top:3rem;}
+    </style>
+</head>
+
+<body>
+  <header>
+    <h1>EcoBiomed Kazakhstan</h1>
+    <p>Quality Antiseptic &amp; Disinfecting Solutions – Anosan</p>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="mission.html">Our Mission</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Intro -->
+    <section class="hero">
+      <!-- Replace with your own logo -->
+      <img src="https://via.placeholder.com/200x80?text=EcoBiomed+Logo" alt="EcoBiomed Logo">
+      <h2>Welcome to Anosan</h2>
+      <p>Effective, safe, and environmentally-friendly antiseptic products for healthcare, industry, and home.</p>
+    </section>
+
+    <!-- About Us -->
+    <section class="about">
+      <h2>About Us</h2>
+      <p>EcoBiomed Kazakhstan develops high‑quality antiseptic and disinfecting solutions under the Anosan brand. Our products are formulated with proven ingredients, focusing on safety, efficacy, and environmental responsibility.</p>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="mission">
+      <h2>Our Mission</h2>
+      <p>To protect health and hygiene across Kazakhstan and beyond by delivering reliable, affordable antiseptic products that meet international standards.</p>
+    </section>
+
+    <!-- Why Choose Anosan -->
+    <section class="benefits">
+      <h2>Why Choose Anosan?</h2>
+      <ul>
+        <li>Clinically tested efficacy</li>
+        <li>Fast‑acting, residue‑free formulas</li>
+        <li>Environmentally conscious production</li>
+        <li>Support for local healthcare facilities</li>
+      </ul>
+    </section>
+
+    <!-- Product grid -->
+    <section class="products">
+      <!-- Product #1 -->
+      <article class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Anosan+Spray" alt="Anosan Spray">
+        <h3>Anosan Spray</h3>
+        <p>Fast-acting spray for surfaces and equipment.</p>
+      </article>
+
+      <!-- Product #2 -->
+      <article class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Anosan+Wipes" alt="Anosan Wipes">
+        <h3>Anosan Wipes</h3>
+        <p>Pre-moistened wipes – convenient, no-rinse cleaning.</p>
+      </article>
+
+      <!-- Product #3 -->
+      <article class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Anosan+Liquid" alt="Anosan Liquid">
+        <h3>Anosan Liquid</h3>
+        <p>Concentrated liquid for large-area disinfection.</p>
+      </article>
+
+      <!-- Add more cards as needed -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoBiomed Kazakhstan – All rights reserved.</p>
+    <p>Contact: <a href="mailto:info@ecobiomed.kz">info@ecobiomed.kz</a></p>
+  </footer>
+</body>
+</html>
